@@ -1,0 +1,32 @@
+{
+    "name": "gradints/laravel-artisan-commands",
+    "description": "Adds more artisan commands",
+    "type": "laravel-plugin",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": ">=12.0 <14.0",
+        "illuminate/console": ">=12.0 <14.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.29"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Gradin\\LaravelArtisanCommands\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Christhofer",
+            "email": "christhofer@gradin.co.id"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Gradin\\LaravelArtisanCommands\\LaravelArtisanCommandsServiceProvider"
+            ]
+        }
+    }
+}
